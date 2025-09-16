@@ -1,0 +1,32 @@
+{
+    "title": "More the Merrier: Towards Multi-Emotion and Intensity Controllable Response Generation",
+    "authors": [
+        {
+            "name": "Mauajama Firdaus",
+            "affiliation": "Indian Institute of Technology Patna"
+        },
+        {
+            "name": "Hardik Chauhan",
+            "affiliation": "Indian Institute of Technology Patna"
+        },
+        {
+            "name": "Asif Ekbal",
+            "affiliation": "Indian Institute of Technology Patna"
+        },
+        {
+            "name": "Pushpak Bhattacharyya",
+            "affiliation": "Indian Institute of Technology Patna"
+        }
+    ],
+    "abstract": "The focus on conversational systems has recently shifted towards creating engaging agents by inculcating emotions into them. Human emotions are highly complex as humans can express multiple emotions with varying intensity in a single utterance, whereas the conversational agents convey only one emotion in their responses. To infuse human-like behaviour in the agents, we introduce the task of multi-emotion controllable response generation with the ability to express different emotions with varying levels of intensity in an open-domain dialogue system. We introduce a Multiple Emotion Intensity aware Multi-party Dialogue (MEIMD) dataset having 34k conversations taken from 8 different TV Series. We finally propose a Multiple Emotion with Intensity-based Dialogue Generation (MEI-DG) framework. The system employs two novel mechanisms: viz. (i) determining the trade-off between the emotion and generic words,  while focusing on the intensity of the desired emotions; and (ii) computing the amount of emotion left to be expressed, thereby regulating the generation accordingly. The detailed evaluation shows that our proposed approach attains superior performance compared to the baseline models.",
+    "doi": "10.1609/aaai.v35i14.17517",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17517/17517-13-21011-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 14: AAAI-21 Technical Tracks 14Volume",
+        "track": "AAAI Technical Track on Speech and Natural Language Processing I"
+    }
+}

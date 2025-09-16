@@ -1,0 +1,28 @@
+{
+    "title": "On Learning Deep Models with Imbalanced Data Distribution",
+    "authors": [
+        {
+            "name": "Puspita Majumdar",
+            "affiliation": "IIIT Delhi"
+        },
+        {
+            "name": "Richa Singh",
+            "affiliation": "IIIT Delhi"
+        },
+        {
+            "name": "Mayank Vatsa",
+            "affiliation": "IIIT Delhi"
+        }
+    ],
+    "abstract": "The availability of large training data has led to the development of sophisticated deep learning algorithms to achieve state-of-the-art performance on various tasks and several applications have been benefited immensely. Despite the unparalleled success, the performance of deep learning algorithms depends significantly on the training data distribution. An imbalance in training data distribution affects the performance of deep models. Our research focuses on designing and developing solutions for different real-world problems, specifically related to facial analytic tasks, with imbalanced data distribution. These problems include injured face recognition, fake image detection, and estimation and mitigation of bias in model prediction.",
+    "doi": "10.1609/aaai.v35i18.17857",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17857/17857-13-21351-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 18: AAAI-21 Student Papers and DemonstrationsVolume",
+        "track": "The Twenty-Sixth AAAI/SIGAI Doctoral Consortium"
+    }
+}

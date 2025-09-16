@@ -1,0 +1,36 @@
+{
+    "title": "Stock Selection via Spatiotemporal Hypergraph Attention Network: A Learning to Rank Approach",
+    "authors": [
+        {
+            "name": "Ramit Sawhney",
+            "affiliation": "IIIT Delhi"
+        },
+        {
+            "name": "Shivam Agarwal",
+            "affiliation": "Manipal Institute of Technology"
+        },
+        {
+            "name": "Arnav Wadhwa",
+            "affiliation": "MIDAS@IIITD"
+        },
+        {
+            "name": "Tyler Derr",
+            "affiliation": "Vanderbilt University"
+        },
+        {
+            "name": "Rajiv Ratn Shah",
+            "affiliation": "IIIT Delhi"
+        }
+    ],
+    "abstract": "Quantitative trading and investment decision making are intricate financial tasks that rely on accurate stock selection. Despite advances in deep learning that have made significant progress in the complex and highly stochastic stock prediction problem, modern solutions face two significant limitations.  They do not directly optimize the target of investment in terms of profit, and treat each stock as independent from the others, ignoring the rich signals between related stocks' temporal price movements. Building on these limitations, we reformulate stock prediction as a learning to rank problem and propose STHAN-SR, a neural hypergraph architecture for stock selection. The key novelty of our work is the proposal of modeling the complex relations between stocks through a hypergraph and a temporal Hawkes attention mechanism to tailor a new spatiotemporal attention hypergraph network architecture to rank stocks based on profit by jointly modeling stock interdependence and the temporal evolution of their prices. Through experiments on three markets spanning over six years of data, we show that STHAN-SR significantly outperforms state-of-the-art neural stock forecasting methods. We validate our design choices through ablative and exploratory analyses over STHAN-SR's spatial and temporal components and demonstrate its practical applicability.",
+    "doi": "10.1609/aaai.v35i1.16127",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/16127/16127-13-19621-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 1: AAAI-21 Technical Tracks 1Volume",
+        "track": "AAAI Technical Track on Application Domains"
+    }
+}

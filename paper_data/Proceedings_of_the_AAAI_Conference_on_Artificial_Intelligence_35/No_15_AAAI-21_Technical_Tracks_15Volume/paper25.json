@@ -1,0 +1,32 @@
+{
+    "title": "Generate Your Counterfactuals: Towards Controlled Counterfactual Generation for Text",
+    "authors": [
+        {
+            "name": "Nishtha Madaan",
+            "affiliation": "IBM Research AI"
+        },
+        {
+            "name": "Inkit Padhi",
+            "affiliation": "IBM Research AI"
+        },
+        {
+            "name": "Naveen Panwar",
+            "affiliation": "IBM Research AI"
+        },
+        {
+            "name": "Diptikalyan Saha",
+            "affiliation": "IBM Research AI"
+        }
+    ],
+    "abstract": "Machine Learning has seen tremendous growth recently, which has led to a larger adaptation of ML systems for educational assessments, credit risk, healthcare, employment, criminal justice, to name a few. The trustworthiness of ML and NLP systems is a crucial aspect and requires a guarantee that the decisions they make are fair and robust. Aligned with this, we propose a novel framework GYC, to generate a set of exhaustive counterfactual text, which are crucial for testing these ML systems. Our main contributions include a) We introduce GYC, a framework to generate counterfactual samples such that the generation is plausible, diverse, goal-oriented, and effective, b) We generate counterfactual samples, that can direct the generation towards a corresponding texttt{condition} such as named-entity tag, semantic role label, or sentiment. Our experimental results on various domains show that GYC generates counterfactual text samples exhibiting the above four properties. GYC generates counterfactuals that can act as test cases to evaluate a model and any text debiasing algorithm.",
+    "doi": "10.1609/aaai.v35i15.17594",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17594/17594-13-21088-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 15: AAAI-21 Technical Tracks 15Volume",
+        "track": "AAAI Technical Track on Speech and Natural Language Processing II"
+    }
+}

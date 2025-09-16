@@ -1,0 +1,28 @@
+{
+    "title": "Estimation of Spectral Risk Measures",
+    "authors": [
+        {
+            "name": "Ajay Kumar Pandey",
+            "affiliation": "Department of Computer Science and Engineering, Indian Institute of Technology Madras, Chennai, India"
+        },
+        {
+            "name": "Prashanth L.A.",
+            "affiliation": "Department of Computer Science and Engineering, Indian Institute of Technology Madras, Chennai, India"
+        },
+        {
+            "name": "Sanjay P. Bhat",
+            "affiliation": "TCS Research, Hyderabad, India, and Department of Electrical Engineering, Indian Institute of Technology Madras, Chennai, India"
+        }
+    ],
+    "abstract": "We consider the problem of estimating a spectral risk measure (SRM) from i.i.d. samples, and propose a novel method that is based on numerical integration. We show that our SRM estimate concentrates exponentially, when the underlying distribution has bounded support. Further, we also consider the case when the underlying distribution satisfies an exponential moment bound, which includes sub-Gaussian and subexponential distributions. For these distributions, we derive a concentration bound for our estimation scheme. We validate the theoretical findings on a synthetic setup, and in a vehicular traffic routing application.",
+    "doi": "10.1609/aaai.v35i13.17444",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17444/17444-13-20938-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 13: AAAI-21 Technical Tracks 13Volume",
+        "track": "AAAI Technical Track on Reasoning under Uncertainty"
+    }
+}

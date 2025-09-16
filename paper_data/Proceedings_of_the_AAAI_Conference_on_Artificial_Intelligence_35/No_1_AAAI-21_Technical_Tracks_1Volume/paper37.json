@@ -1,0 +1,24 @@
+{
+    "title": "Model-Agnostic Fits for Understanding Information Seeking Patterns in Humans",
+    "authors": [
+        {
+            "name": "Soumya Chatterjee",
+            "affiliation": "Indian Institute of Technology Bombay"
+        },
+        {
+            "name": "Pradeep Shenoy",
+            "affiliation": "Google Research India"
+        }
+    ],
+    "abstract": "In decision making tasks under uncertainty, humans display characteristic biases in seeking, integrating, and acting upon information relevant to the task. Here, we reexamine data from previous carefully designed experiments, collected at scale, that measured and catalogued these biases in aggregate form. We design deep learning models that replicate these biases in aggregate, while also capturing individual variation in behavior. A key finding of our work is that paucity of data collected from each individual subject can be overcome by sampling large numbers of subjects from the population, while still capturing individual differences. We predict human behavior with high accuracy without making any assumptions about task goals, reward structure, or individual biases, thus providing a model-agnostic fit to human behavior in the task. Such an approach can sidestep potential limitations in modeler-specified inductive biases, and has implications for computational modeling of human cognitive function in general, and of human-AI interfaces in particular.",
+    "doi": "10.1609/aaai.v35i1.16160",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/16160/16160-13-19654-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 1: AAAI-21 Technical Tracks 1Volume",
+        "track": "AAAI Technical Track on Cognitive Modeling and Cognitive Systems"
+    }
+}

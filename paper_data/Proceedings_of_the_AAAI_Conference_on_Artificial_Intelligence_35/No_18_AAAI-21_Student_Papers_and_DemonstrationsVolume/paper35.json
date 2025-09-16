@@ -1,0 +1,32 @@
+{
+    "title": "Bootstrapping Dialog Models from Human to Human Conversation Logs",
+    "authors": [
+        {
+            "name": "Pankaj Dhoolia",
+            "affiliation": "IBM Research AI, New Delhi"
+        },
+        {
+            "name": "Vineet Kumar",
+            "affiliation": "IBM Research AI, New Delhi"
+        },
+        {
+            "name": "Danish Contractor",
+            "affiliation": "IBM Research AI, New Delhi"
+        },
+        {
+            "name": "Sachindra Joshi",
+            "affiliation": "IBM Research AI, New Delhi"
+        }
+    ],
+    "abstract": "State-of-the-art commercial dialog platforms provide powerful tools to build a conversational agent. These platforms provide complete control to the dialog designer to model user-agent interactions. However, a dialog designer needs to rely on domain experts to manually build the dialog model -- by creating dialog flow nodes and modeling user intents. This process is laborious, time consuming and expensive and does not allow the designer to exploit human to human conversation logs effectively. In this work, we present a research prototype that can ingest human-to-human conversation logs between an end-user and an agent, and suggest user-intents and agent-responses, given a conversation context. We utilize human to human conversation logs to build two emulators: user and agent. An agent emulator models an agent response given the conversation context so far, and a user emulator outputs possible user responses. Our system is able to recommend conversational  intents as well as conversation flow using emulators based on real-world data, thus making the process of designing a bot more efficient. To the best our knowledge this is the first system that enables data-driven dialog model creation by emulating users and agents.",
+    "doi": "10.1609/aaai.v35i18.18000",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/18000/18000-13-21494-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 18: AAAI-21 Student Papers and DemonstrationsVolume",
+        "track": "AAAI Demonstration Track"
+    }
+}

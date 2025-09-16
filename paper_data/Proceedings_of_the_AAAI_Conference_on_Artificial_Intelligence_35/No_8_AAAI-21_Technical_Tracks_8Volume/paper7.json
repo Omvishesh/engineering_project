@@ -1,0 +1,28 @@
+{
+    "title": "Automated Clustering of High-dimensional Data with a Feature Weighted Mean Shift Algorithm",
+    "authors": [
+        {
+            "name": "Saptarshi Chakraborty",
+            "affiliation": "University of California, Berkeley"
+        },
+        {
+            "name": "Debolina Paul",
+            "affiliation": "Indian Statistical Institute"
+        },
+        {
+            "name": "Swagatam Das",
+            "affiliation": "Indian Statistical Institute"
+        }
+    ],
+    "abstract": "Mean shift is a simple interactive procedure that gradually shifts data points towards the mode which denotes the highest density of data points in the region. Mean shift algorithms have been effectively used for data denoising, mode seeking, and finding the number of clusters in a dataset in an automated fashion. However, the merits of mean shift quickly fade away as the data dimensions increase and only a handful of features contain useful information about the cluster structure of the data. We propose a simple yet elegant feature-weighted variant of mean shift to efficiently learn the feature importance and thus, extending the merits of mean shift to high-dimensional data. The resulting algorithm not only outperforms the conventional mean shift clustering procedure but also preserves its computational simplicity. In addition, the proposed method comes with rigorous theoretical convergence guarantees and a convergence rate of at least a cubic order. The efficacy of our proposal is thoroughly assessed through experimental comparison against baseline and state-of-the-art clustering methods on synthetic as well as real-world datasets.",
+    "doi": "10.1609/aaai.v35i8.16854",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/16854/16854-13-20348-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 8: AAAI-21 Technical Tracks 8Volume",
+        "track": "AAAI Technical Track on Machine Learning I"
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "title": "HateXplain: A Benchmark Dataset for Explainable Hate Speech Detection",
+    "authors": [
+        {
+            "name": "Binny Mathew",
+            "affiliation": "Indian Institute of Technology, Kharagpur, India"
+        },
+        {
+            "name": "Punyajoy Saha",
+            "affiliation": "Indian Institute of Technology, Kharagpur, India"
+        },
+        {
+            "name": "Seid Muhie Yimam",
+            "affiliation": "Universität Hamburg, Germany"
+        },
+        {
+            "name": "Chris Biemann",
+            "affiliation": "Universität Hamburg, Germany"
+        },
+        {
+            "name": "Pawan Goyal",
+            "affiliation": "Indian Institute of Technology, Kharagpur, India"
+        },
+        {
+            "name": "Animesh Mukherjee",
+            "affiliation": "Indian Institute of Technology, Kharagpur, India"
+        }
+    ],
+    "abstract": "Hate speech is a challenging issue plaguing the online social media. While better models for hate speech detection are continuously being developed, there is little research on the bias and interpretability aspects of hate speech. In this paper, we introduce HateXplain, the first benchmark hate speech dataset covering multiple aspects of the issue. Each post in our dataset is annotated from three different perspectives: the basic, commonly used 3-class classification (i.e., hate, offensive or normal), the target community (i.e., the community that has been the victim of hate speech/offensive speech in the post), and the rationales, i.e., the portions of the post on which their labelling decision (as hate, offensive or normal) is based. We utilize existing state-of-the-art models and observe that even models that perform very well in classification do not score high on explainability metrics like model plausibility and faithfulness. We also observe that models, which utilize the human rationales for training, perform better in reducing unintended bias towards target communities. We have made our code and dataset public for other researchers.",
+    "doi": "10.1609/aaai.v35i17.17745",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17745/17745-13-21239-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 17: IAAI-21, EAAI-21, AAAI-21 Special Programs and Special TrackVolume",
+        "track": "AAAI Special Track on AI for Social Impact"
+    }
+}

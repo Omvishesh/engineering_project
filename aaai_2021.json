@@ -1,0 +1,122 @@
+[
+    {
+        "url": "https://aaai.org/papers/00497-stock-selection-via-spatiotemporal-hypergraph-attention-network-a-learning-to-rank-approach/"
+    },
+    {
+        "url": "https://aaai.org/papers/00453-rarebert-transformer-architecture-for-rare-disease-patient-identification-using-administrative-claims/"
+    },
+    {
+        "url": "https://aaai.org/papers/00142-towered-actor-critic-for-handling-multiple-action-types-in-reinforcement-learning-for-drug-discovery/"
+    },
+    {
+        "url": "https://aaai.org/papers/00063-differentially-private-link-prediction-with-protected-connections/"
+    },
+    {
+        "url": "https://aaai.org/papers/00072-graph-neural-network-to-dilute-outliers-for-refactoring-monolith-application/"
+    },
+    {
+        "url": "https://aaai.org/papers/00784-model-agnostic-fits-for-understanding-information-seeking-patterns-in-humans/"
+    },
+    {
+        "url": "https://aaai.org/papers/01379-a-systematic-evaluation-of-object-detection-networks-for-scientific-plots/"
+    },
+    {
+        "url": "https://aaai.org/papers/02532-enhanced-regularizers-for-attributional-robustness/"
+    },
+    {
+        "url": "https://aaai.org/papers/02337-few-shot-lifelong-learning/"
+    },
+    {
+        "url": "https://aaai.org/papers/01836-dynamic-to-static-lidar-scan-reconstruction-using-adversarially-trained-auto-encoder/"
+    },
+    {
+        "url": "https://aaai.org/papers/03922-symmetric-component-caching-for-model-counting-on-combinatorial-instances/"
+    },
+    {
+        "url": "https://aaai.org/papers/04054-neural-latent-space-model-for-dynamic-networks-and-temporal-knowledge-graphs/"
+    },
+    {
+        "url": "https://aaai.org/papers/05472-fair-and-efficient-allocations-under-lexicographic-preferences/"
+    },
+    {
+        "url": "https://aaai.org/papers/07185-generalized-adversarially-learned-inference/"
+    },
+    {
+        "url": "https://aaai.org/papers/06930-automated-clustering-of-high-dimensional-data-with-a-feature-weighted-mean-shift-algorithm/"
+    },
+    {
+        "url": "https://aaai.org/papers/06653-an-enhanced-advising-model-in-teacher-student-framework-using-state-categorization/"
+    },
+    {
+        "url": "https://aaai.org/papers/06750-exgan-adversarial-generation-of-extreme-samples/"
+    },
+    {
+        "url": "https://aaai.org/papers/06636-computing-an-efficient-exploration-basis-for-learning-with-univariate-polynomial-features/"
+    },
+    {
+        "url": "https://aaai.org/papers/08110-glister-generalization-based-data-subset-selection-for-efficient-and-robust-learning/"
+    },
+    {
+        "url": "https://aaai.org/papers/07630-high-dimensional-bayesian-optimization-via-tree-structured-additive-models/"
+    },
+    {
+        "url": "https://aaai.org/papers/09046-game-of-gradients-mitigating-irrelevant-clients-in-federated-learning/"
+    },
+    {
+        "url": "https://aaai.org/papers/09445-adversarial-permutation-guided-node-representations-for-link-prediction/"
+    },
+    {
+        "url": "https://aaai.org/papers/09481-a-deeper-look-at-the-hessian-eigenspectrum-of-deep-neural-networks-and-its-applications-to-regularization/"
+    },
+    {
+        "url": "https://aaai.org/papers/10709-enhanced-audio-tagging-via-multi-to-single-modal-teacher-student-mutual-learning/"
+    },
+    {
+        "url": "https://aaai.org/papers/12166-estimation-of-spectral-risk-measures/"
+    },
+    {
+        "url": "https://aaai.org/papers/12123-relational-boosted-bandits/"
+    },
+    {
+        "url": "https://aaai.org/papers/12710-how-linguistically-fair-are-multilingual-pre-trained-language-models/"
+    },
+    {
+        "url": "https://aaai.org/papers/12821-more-the-merrier-towards-multi-emotion-and-intensity-controllable-response-generation/"
+    },
+    {
+        "url": "https://aaai.org/papers/13613-the-heads-hypothesis-a-unifying-statistical-approach-towards-understanding-multi-headed-attention-in-bert/"
+    },
+    {
+        "url": "https://aaai.org/papers/13525-generating-natural-language-attacks-in-a-hard-label-black-box-setting/"
+    },
+    {
+        "url": "https://aaai.org/papers/13516-generate-your-counterfactuals-towards-controlled-counterfactual-generation-for-text/"
+    },
+    {
+        "url": "https://aaai.org/papers/14867-hatexplain-a-benchmark-dataset-for-explainable-hate-speech-detection/"
+    },
+    {
+        "url": "https://aaai.org/papers/14893-we-don-t-speak-the-same-language-interpreting-polarization-through-machine-translation/"
+    },
+    {
+        "url": "https://aaai.org/papers/14831-prediction-of-landfall-intensity-location-and-time-of-a-tropical-cyclone/"
+    },
+    {
+        "url": "https://aaai.org/papers/15416-device-fabrication-knowledge-extraction-from-materials-science-literature/"
+    },
+    {
+        "url": "https://aaai.org/papers/15401-carbon-to-diamond-an-incident-remediation-assistant-system-from-site-reliability-engineers-conversations-in-hybrid-cloud-operations/"
+    },
+    {
+        "url": "https://aaai.org/papers/15331-vru-pose-ssd-multiperson-pose-estimation-for-automated-driving/"
+    },
+    {
+        "url": "https://aaai.org/papers/15255-attr2style-a-transfer-learning-approach-for-inferring-fashion-styles-via-apparel-attributes/"
+    },
+    {
+        "url": "https://aaai.org/papers/15720-on-learning-deep-models-with-imbalanced-data-distribution/"
+    },
+    {
+        "url": "https://aaai.org/papers/16024-bootstrapping-dialog-models-from-human-to-human-conversation-logs/"
+    }
+]

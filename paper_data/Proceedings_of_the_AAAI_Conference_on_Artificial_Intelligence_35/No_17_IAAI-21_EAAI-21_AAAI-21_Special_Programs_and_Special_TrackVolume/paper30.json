@@ -1,0 +1,32 @@
+{
+    "title": "Carbon to Diamond: An Incident Remediation Assistant System From Site Reliability Engineers’ Conversations in Hybrid Cloud Operations",
+    "authors": [
+        {
+            "name": "Suranjana Samanta",
+            "affiliation": "IBM Research India"
+        },
+        {
+            "name": "Ajay Gupta",
+            "affiliation": "IBM Research India"
+        },
+        {
+            "name": "Prateeti Mohapatra",
+            "affiliation": "IBM Research India"
+        },
+        {
+            "name": "Amar Prakash Azad",
+            "affiliation": "IBM Research India"
+        }
+    ],
+    "abstract": "Conversational channels are changing the landscape of hybrid cloud service management. These channels are becoming important avenues for Site Reliability Engineers (SREs) %Subject Matter Experts (SME)  to collaboratively work together to resolve an incident or issue. Identifying segmented conversations and extracting key insights or artefacts from them can help engineers to improve the efficiency of the incident remediation process by using information retrieval mechanisms for similar  incidents.  However, it has been empirically observed that due to the semi-formal behavior of such conversations (human language) the conversations are very unique in nature and also contain domain-specific terms. %It is important to identify the correct keywords and artefacts like symptoms, issue etc., present in the conversation chats.  In this paper, we build a framework that taps into the conversational channels and uses various learning methods to (1) understand and extract key artefacts from conversations like diagnostic steps and resolution actions taken and (2) present an approach to identify past conversations about similar issues. Experimental results on our dataset show the efficacy of the methods used in our proposed system.",
+    "doi": "10.1609/aaai.v35i17.17809",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17809/17809-13-21303-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 17: IAAI-21, EAAI-21, AAAI-21 Special Programs and Special TrackVolume",
+        "track": "IAAI Technical Track on Emerging Applications of AI"
+    }
+}

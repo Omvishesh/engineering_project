@@ -1,0 +1,48 @@
+{
+    "title": "VRU Pose-SSD: Multiperson Pose Estimation For Automated Driving",
+    "authors": [
+        {
+            "name": "Chandan Kumar",
+            "affiliation": "Mercedes-Benz Research and Development India"
+        },
+        {
+            "name": "Jayanth Ramesh",
+            "affiliation": "Mercedes-Benz Research and Development India"
+        },
+        {
+            "name": "Bodhisattwa Chakraborty",
+            "affiliation": "Mercedes-Benz Research and Development India"
+        },
+        {
+            "name": "Renjith Raman",
+            "affiliation": "Mercedes-Benz Research and Development India"
+        },
+        {
+            "name": "Christoph Weinrich",
+            "affiliation": "Robert Bosch GmbH, Germany"
+        },
+        {
+            "name": "Anurag Mundhada",
+            "affiliation": "Axogyan AI, Bangalore"
+        },
+        {
+            "name": "Arjun Jain",
+            "affiliation": "Indian Institute of Science,Bangalore, India Axogyan AI, India"
+        },
+        {
+            "name": "Fabian B. Flohr",
+            "affiliation": "Mercedes-Benz AG, Stuttgart, Germany."
+        }
+    ],
+    "abstract": "We present a fast and efficient approach for joint person detection and pose estimation optimized for automated driving (AD) in urban scenarios. We use a multitask weight sharing architecture to jointly train detection and pose estimation. This modular architecture allows us to accommodate different downstream tasks in the future. By systematic large-scale experiments on the Tsinghua-Daimler Urban Pose Dataset (TDUP), we obtain multiple models with varying accuracy-speed trade-offs. We then quantize and optimize our network for deployment and present a detailed analysis of the efficacy of the algorithm. We introduce a two-stage evaluation strategy, which is more suitable for AD and achieve a significant performance improvement in comparison to state-of-the-art approaches. Our optimized model runs at 52~fps on full HD images and still reaches a competitive performance of 32.25~LAMR. We are confident that our work serves as an enabler to tackle higher-level tasks like VRU intention estimation and gesture recognition, which rely on stable pose estimates and will play a crucial role in future AD systems.",
+    "doi": "10.1609/aaai.v35i17.17800",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17800/17800-13-21294-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 17: IAAI-21, EAAI-21, AAAI-21 Special Programs and Special TrackVolume",
+        "track": "IAAI Technical Track on Emerging Applications of AI"
+    }
+}

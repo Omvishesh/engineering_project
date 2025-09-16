@@ -1,0 +1,44 @@
+{
+    "title": "Device Fabrication Knowledge Extraction from Materials Science Literature",
+    "authors": [
+        {
+            "name": "Neelanshi Wadhwa",
+            "affiliation": "Tata Consultancy Services Ltd"
+        },
+        {
+            "name": "Sarath S",
+            "affiliation": "Tata Consultancy Services Ltd"
+        },
+        {
+            "name": "Sapan Shah",
+            "affiliation": "Tata Consultancy Services Ltd"
+        },
+        {
+            "name": "Sreedhar Reddy",
+            "affiliation": "Tata Consultancy Services Ltd"
+        },
+        {
+            "name": "Pritwish Mitra",
+            "affiliation": "Tata Consultancy Services Ltd"
+        },
+        {
+            "name": "Deepak Jain",
+            "affiliation": "Tata Consultancy Services Ltd"
+        },
+        {
+            "name": "Beena Rai",
+            "affiliation": "Tata Consultancy Services Ltd"
+        }
+    ],
+    "abstract": "Devices like solar cells, batteries etc. often comprise of a host of material types including organic, inorganic and hybrid materials. The fabrication procedures for these devices involve screening or designing the right set of materials and then subjecting them to a sequence of operations under very specific conditions. The performance characteristics of a device critically depend on the materials used in its fabrication, the specific operations carried out, their operating conditions and the specific sequence in which they are carried out. The space of potential materials, operations and operating conditions is vast, and selecting the right combination thereof to achieve the desired characteristics is a knowledge intensive activity. A large amount of such device fabrication knowledge is available in the form of publications, patents, company reports and so on. In this paper, we present a system that systematically extracts this knowledge from materials science literature. The extracted knowledge is represented as knowledge graphs conforming to an ontology that can be queried to make informed decisions in device fabrication procedures. The system first identifies the set of relevant paragraphs that contain fabrication knowledge. It then employs state of the art entity and relation extraction models to identify instances of operations, methods, materials, etc. and relations between them. The system then applies an unsupervised algorithm to identify sequences of operations representing fabrication procedures. We applied our system on solar cell fabrication knowledge extraction and achieved good performance. We believe our results provide much needed impetus for further work in this area.",
+    "doi": "10.1609/aaai.v35i17.17811",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17811/17811-13-21305-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 17: IAAI-21, EAAI-21, AAAI-21 Special Programs and Special TrackVolume",
+        "track": "IAAI Technical Track on Emerging Applications of AI"
+    }
+}

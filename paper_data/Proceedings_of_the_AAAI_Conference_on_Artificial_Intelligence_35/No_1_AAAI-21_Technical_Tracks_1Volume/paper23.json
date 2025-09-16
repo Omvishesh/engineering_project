@@ -1,0 +1,48 @@
+{
+    "title": "Towered Actor Critic For Handling Multiple Action Types In Reinforcement Learning For Drug Discovery",
+    "authors": [
+        {
+            "name": "Sai Krishna Gottipati",
+            "affiliation": "99andBeyond"
+        },
+        {
+            "name": "Yashaswi Pathak",
+            "affiliation": "International Institute of Information Technology, Hyderabad"
+        },
+        {
+            "name": "Boris Sattarov",
+            "affiliation": "99andBeyond"
+        },
+        {
+            "name": "Sahir",
+            "affiliation": "Department of Computing Science, University of Alberta"
+        },
+        {
+            "name": "Rohan Nuttall",
+            "affiliation": "Department of Computing Science, University of Alberta"
+        },
+        {
+            "name": "Mohammad Amini",
+            "affiliation": "99andBeyond"
+        },
+        {
+            "name": "Matthew E. Taylor",
+            "affiliation": "Department of Computing Science, University of Alberta Alberta Machine Intelligence Institute (Amii) Canada CIFAR AI Chair"
+        },
+        {
+            "name": "Sarath Chandar",
+            "affiliation": "Mila - Quebec AI Institute Canada CIFAR AI Chair Ecole Polytechnique Montreal"
+        }
+    ],
+    "abstract": "Reinforcement learning (RL) has made significant progress in both abstract and real-world domains, but the majority of state-of-the-art algorithms deal only with monotonic actions. However, some applications require agents to reason over different types of actions. Our application simulates reaction-based molecule generation, used as part of the drug discovery pipeline, and includes both uni-molecular and bi-molecular reactions. This paper introduces  a novel framework, towered actor critic (TAC), to handle multiple action types. The TAC framework is general in that it is designed to be combined with any existing RL algorithms for continuous action space. We combine it with TD3 to empirically obtain significantly better results than existing methods in the drug discovery setting. TAC is also applied to RL benchmarks in OpenAI Gym and results show that our framework can improve, or at least does not hurt, performance relative to standard TD3.",
+    "doi": "10.1609/aaai.v35i1.16087",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/16087/16087-13-19581-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 1: AAAI-21 Technical Tracks 1Volume",
+        "track": "AAAI Technical Track on Application Domains"
+    }
+}

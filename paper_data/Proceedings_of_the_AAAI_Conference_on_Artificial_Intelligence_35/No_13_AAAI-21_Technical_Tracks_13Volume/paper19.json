@@ -1,0 +1,28 @@
+{
+    "title": "Relational Boosted Bandits",
+    "authors": [
+        {
+            "name": "Ashutosh Kakadiya",
+            "affiliation": "Robert Bosch Centre for Data Science and Artificial Intelligence, Indian Institute of Technology Madras"
+        },
+        {
+            "name": "Sriraam Natarajan",
+            "affiliation": "The University of Texas at Dallas"
+        },
+        {
+            "name": "Balaraman Ravindran",
+            "affiliation": "Robert Bosch Centre for Data Science and Artificial Intelligence, Indian Institute of Technology Madras"
+        }
+    ],
+    "abstract": "Contextual bandits algorithms have become essential in real-world user interaction problems in recent years. However, these algorithms represent context as attribute value representation, which makes them infeasible for real world domains like social networks, which are inherently relational. We propose Relational Boosted Bandits  (RB2), a contextual bandits algorithm for relational domains based on (relational) boosted trees. RB2 enables us to learn interpretable and explainable models due to the more descriptive nature of the relational representation. We empirically demonstrate the effectiveness and interpretability of RB2 on tasks such as link prediction, relational classification, and recommendation.",
+    "doi": "10.1609/aaai.v35i13.17439",
+    "pdf_download_link": "https://cdn.aaai.org/ojs/17439/17439-13-20933-1-2-20210518.pdf",
+    "topics": [
+        "AAAI"
+    ],
+    "proceedings": {
+        "conference_title": "Proceedings of the AAAI Conference on Artificial Intelligence, 35",
+        "issue": "No. 13: AAAI-21 Technical Tracks 13Volume",
+        "track": "AAAI Technical Track on Reasoning under Uncertainty"
+    }
+}
